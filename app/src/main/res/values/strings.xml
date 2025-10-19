@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">A193384_AMIRUL_HAZIQ_DR_HUSSEIN-LAB1</string>
+    <string name="happy_birthday_text">Happy Birthday Kucing!</string>
+    <string name="signature_text">From: Jiku</string>
+    <string name="invitation_line">You are invited to the wedding of</string>
+    <string name="couple_names">Alex &amp; Jamie</string> <!-- Note: '&' is escaped as '&amp;' -->
+    <string name="wedding_date">Saturday, 26 October 2026</string>
+    <string name="venue_name">The Grand Garden Hall</string>
+    <string name="rsvp_message_label">Enter your message or RSVP</string>
+    <string name="rsvp_button_text">RSVP</string>
+    <string name="wedding_background_description">Wedding invitation background with floral
+        patterns
+    </string>
+
+    <!-- <string name="app_name">Wedding Card</string> -->
+
+    <!-- <string name="app_name">Wedding Card</string> -->
+</resources>
